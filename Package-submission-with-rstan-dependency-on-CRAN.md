@@ -13,7 +13,12 @@
 </p>
 </div>
 
-3. 
+3. The folder where the package is hosted will have these files.
+<div>
+<p style = 'text-align:center;'>
+<img src="https://github.com/JavierRojasC/JavierRCam/blob/master/folderpkg.png?raw=true" width="300px">
+</p>
+</div>
 
 # **WARNING**
 ## To obtain the expected result after completing these steps, it is necessary that you fulfill the following aspects.
