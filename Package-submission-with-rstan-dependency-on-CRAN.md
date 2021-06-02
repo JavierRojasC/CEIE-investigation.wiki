@@ -6,7 +6,7 @@
 </p>
 </div>
 
-2. Using the function [_use_rstan()_](https://www.rdocumentation.org/packages/rstantools/versions/2.1.1/topics/use_rstan) from the **rstantools** package. This function add Stan functionality to an existing R package.
+2. Use the function [_use_rstan()_](https://www.rdocumentation.org/packages/rstantools/versions/2.1.1/topics/use_rstan) from the **rstantools** package. This function add Stan functionality to an existing R package.
 <div>
 <p style = 'text-align:center;'>
 <img src="https://github.com/JavierRojasC/JavierRCam/blob/master/userstan.png?raw=true" width="300px">
