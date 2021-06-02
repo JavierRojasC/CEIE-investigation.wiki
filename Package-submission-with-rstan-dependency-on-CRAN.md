@@ -1,5 +1,6 @@
 1. Generate a new project in R, with the _Package_ specification.
 
+\centering
 <div>
 <p style = 'text-align:center;'>
 <img src="https://github.com/JavierRojasC/JavierRCam/blob/master/projectR.png?raw=true" width="300px">
