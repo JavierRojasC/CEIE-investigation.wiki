@@ -6,7 +6,7 @@
 </p>
 </div>
 
-2. Using the function [https://www.rdocumentation.org/packages/rstantools/versions/2.1.1/topics/use_rstan](_use_rstan()_) from the **rstantools** package. This function add Stan functionality to an existing R package.
+2. Using the function [_use_rstan()_](https://www.rdocumentation.org/packages/rstantools/versions/2.1.1/topics/use_rstan) from the **rstantools** package. This function add Stan functionality to an existing R package.
 
 
 3. 
