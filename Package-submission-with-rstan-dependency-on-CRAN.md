@@ -16,27 +16,27 @@
 3. The folder where the package is hosted will have these files.
 <div>
 <p style = 'text-align:center;'>
-<img src="https://github.com/JavierRojasC/JavierRCam/blob/master/folderpkg.png?raw=true" width="300px">
+<img src="https://github.com/JavierRojasC/JavierRCam/blob/master/folderpkg.png?raw=true" width="400px">
 </p>
 </div>
 
 4. Locate the necessary rstan files in _inst > stan_
 <div>
 <p style = 'text-align:center;'>
-<img src="https://github.com/JavierRojasC/JavierRCam/blob/master/standir.png?raw=true" width="300px">
+<img src="https://github.com/JavierRojasC/JavierRCam/blob/master/standir.png?raw=true" width="400px">
 </p>
 </div>
 5. Locate the necessary r files in _R_. 
 > Here is the .R file that contains the function that will be reproduced when the package is installed.
 <div>
 <p style = 'text-align:center;'>
-<img src="https://github.com/JavierRojasC/JavierRCam/blob/master/rfunct.png?raw=true" width="300px">
+<img src="https://github.com/JavierRojasC/JavierRCam/blob/master/rfunct.png?raw=true" width="500px">
 </p>
 </div>
 6. Change the content of DESCRIPTION with the data of your package.
 <div>
 <p style = 'text-align:center;'>
-<img src="https://github.com/JavierRojasC/JavierRCam/blob/master/DESCRIPTION.png?raw=true" width="300px">
+<img src="https://github.com/JavierRojasC/JavierRCam/blob/master/DESCRIPTION.png?raw=true" width="500px">
 </p>
 </div>
 
