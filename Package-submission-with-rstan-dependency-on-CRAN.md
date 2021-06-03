@@ -19,14 +19,28 @@
 <img src="https://github.com/JavierRojasC/JavierRCam/blob/master/folderpkg.png?raw=true" width="300px">
 </p>
 </div>
-4. Change the content of DESCRIPTION with the data of your package.
+
+4. Locate the necessary rstan files in _inst > stan_
+<div>
+<p style = 'text-align:center;'>
+<img src="https://github.com/JavierRojasC/JavierRCam/blob/master/standir.png?raw=true" width="300px">
+</p>
+</div>
+5. Locate the necessary r files in _R_. 
+> Here is the .R file that contains the function that will be reproduced when the package is installed.
+<div>
+<p style = 'text-align:center;'>
+<img src="https://github.com/JavierRojasC/JavierRCam/blob/master/rfunct.png?raw=true" width="300px">
+</p>
+</div>
+6. Change the content of DESCRIPTION with the data of your package.
 <div>
 <p style = 'text-align:center;'>
 <img src="https://github.com/JavierRojasC/JavierRCam/blob/master/DESCRIPTION.png?raw=true" width="300px">
 </p>
 </div>
 
-5. Submit your package on [here.](https://cran.r-project.org/submit.html)
+7. Submit your package on [here.](https://cran.r-project.org/submit.html)
 
 # **WARNING**
 ## To obtain the expected result after completing these steps, it is necessary that you fulfill the following aspects.
