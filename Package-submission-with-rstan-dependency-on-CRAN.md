@@ -33,6 +33,7 @@
 <img src="https://github.com/JavierRojasC/JavierRCam/blob/master/rfunct.png?raw=true" width="500px">
 </p>
 </div>
+
 ## 6. Change the content of DESCRIPTION with the data of your package.
 <div>
 <p style = 'text-align:center;'>
