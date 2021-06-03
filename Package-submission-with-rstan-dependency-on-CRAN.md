@@ -26,7 +26,7 @@
 </p>
 </div>
 
-Submit your package on [here.](https://cran.r-project.org/submit.html)
+5. Submit your package on [here.](https://cran.r-project.org/submit.html)
 
 # **WARNING**
 ## To obtain the expected result after completing these steps, it is necessary that you fulfill the following aspects.
