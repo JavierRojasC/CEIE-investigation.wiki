@@ -26,6 +26,7 @@
 <img src="https://github.com/JavierRojasC/JavierRCam/blob/master/standir.png?raw=true" width="400px">
 </p>
 </div>
+
 ## 5. Locate the necessary r files in _R_. 
 > Here is the .R file that contains the function that will be reproduced when the package is installed.
 <div>
