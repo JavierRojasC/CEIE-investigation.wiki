@@ -19,6 +19,14 @@
 <img src="https://github.com/JavierRojasC/JavierRCam/blob/master/folderpkg.png?raw=true" width="300px">
 </p>
 </div>
+4. Change the content of DESCRIPTION with the data of your package.
+<div>
+<p style = 'text-align:center;'>
+<img src="https://github.com/JavierRojasC/JavierRCam/blob/master/DESCRIPTION.png?raw=true" width="300px">
+</p>
+</div>
+
+Submit your package on [here.](https://cran.r-project.org/submit.html)
 
 # **WARNING**
 ## To obtain the expected result after completing these steps, it is necessary that you fulfill the following aspects.
